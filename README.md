@@ -72,4 +72,8 @@ After a few clock cycles the GCD appears on LED3-LED0 in binary.
 ## Reset
 Flip SW9 ON to reset all registers and FSM back to idle state. Flip OFF before starting a new computation.
 
+## Testbench simulation
+<img width="2559" height="1599" alt="image" src="https://github.com/user-attachments/assets/3358103e-c527-408b-8a78-8c5f611b0fb2" />
+
+
 
